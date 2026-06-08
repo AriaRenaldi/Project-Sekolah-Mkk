@@ -1,0 +1,42 @@
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Dependencies
+node_modules/
+vendor/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Nuxt / frontend output
+.nuxt/
+.output/
+dist/
+
+# Laravel generated files
+storage/logs/*.log
+bootstrap/cache/*.php
+*.sqlite
+
+# Flutter / Android build output
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+android/.gradle/
+android/app/build/
+android/build/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+desktop.ini
+
+# Accidental empty command-output file
+/git
